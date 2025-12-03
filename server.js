@@ -21,7 +21,7 @@ const PORT = process.env.PORT || 8000; // Use port from .env or default to 5000
 const MONGO_URI = process.env.MONGO_URI;
 
 // mongoose.connect(MONGO_URI)
-mongoose.connect("mongodb://localhost:27017")
+mongoose.connect(MONGO_URI)
   .then(() => console.log('✅ MongoDB Connected Successfully'))
   .catch((err) => {
     console.error('❌ MongoDB Connection Error:', err.message);
